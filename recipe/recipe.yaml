@@ -27,7 +27,7 @@ build:
 requirements:
   build:
     - make
-    - pkg-config
+    - pkgconf
     - ${{ compiler('c') }}
     - ${{ compiler('cxx') }}
     - ${{ stdlib('c') }}
